@@ -1,122 +1,122 @@
 [
     {
-        "ip": "217.151.230.186",
-        "port": 9055,
-        "secret": "",
-        "protocol": "SOCKS5",
-        "country_code": "US",
-        "ping": 194
-    },
-    {
-        "ip": "45.195.90.228",
-        "port": 8080,
-        "secret": "",
-        "protocol": "SOCKS5",
-        "country_code": "US",
-        "ping": 270
-    },
-    {
-        "ip": "103.244.243.155",
-        "port": 3128,
-        "secret": "",
-        "protocol": "SOCKS5",
-        "country_code": "US",
-        "ping": 264
-    },
-    {
-        "ip": "47.76.144.139",
-        "port": 9443,
-        "secret": "",
-        "protocol": "SOCKS5",
-        "country_code": "US",
-        "ping": 176
-    },
-    {
-        "ip": "80.74.54.148",
-        "port": 3128,
-        "secret": "",
-        "protocol": "SOCKS5",
-        "country_code": "US",
-        "ping": 120
-    },
-    {
-        "ip": "113.163.156.8",
-        "port": 3128,
-        "secret": "",
-        "protocol": "SOCKS5",
-        "country_code": "US",
-        "ping": 214
-    },
-    {
-        "ip": "80.65.211.149",
-        "port": 8888,
-        "secret": "",
-        "protocol": "SOCKS5",
-        "country_code": "US",
-        "ping": 121
-    },
-    {
-        "ip": "178.238.229.197",
-        "port": 1953,
-        "secret": "",
-        "protocol": "SOCKS5",
-        "country_code": "US",
-        "ping": 115
-    },
-    {
-        "ip": "37.187.74.125",
+        "ip": "41.220.22.7",
         "port": 80,
         "secret": "",
         "protocol": "SOCKS5",
         "country_code": "US",
-        "ping": 114
+        "ping": 238
     },
     {
-        "ip": "103.179.172.167",
-        "port": 18888,
+        "ip": "129.153.105.194",
+        "port": 5566,
         "secret": "",
         "protocol": "SOCKS5",
         "country_code": "US",
-        "ping": 1254
+        "ping": 84
     },
     {
-        "ip": "68.183.60.51",
-        "port": 3129,
+        "ip": "43.128.144.133",
+        "port": 18080,
         "secret": "",
         "protocol": "SOCKS5",
         "country_code": "US",
-        "ping": 31
+        "ping": 173
     },
     {
-        "ip": "16.51.53.116",
-        "port": 37101,
-        "secret": "",
-        "protocol": "SOCKS5",
-        "country_code": "US",
-        "ping": 198
-    },
-    {
-        "ip": "31.42.2.113",
-        "port": 5678,
-        "secret": "",
-        "protocol": "SOCKS5",
-        "country_code": "US",
-        "ping": 146
-    },
-    {
-        "ip": "176.235.182.90",
+        "ip": "220.158.232.118",
         "port": 1080,
         "secret": "",
         "protocol": "SOCKS5",
         "country_code": "US",
-        "ping": 1203
+        "ping": 291
     },
     {
-        "ip": "103.195.65.243",
-        "port": 8080,
+        "ip": "142.54.226.214",
+        "port": 4145,
         "secret": "",
         "protocol": "SOCKS5",
         "country_code": "US",
-        "ping": 1370
+        "ping": 70
+    },
+    {
+        "ip": "37.9.4.101",
+        "port": 1088,
+        "secret": "",
+        "protocol": "SOCKS5",
+        "country_code": "US",
+        "ping": 128
+    },
+    {
+        "ip": "138.124.125.198",
+        "port": 1080,
+        "secret": "",
+        "protocol": "SOCKS5",
+        "country_code": "US",
+        "ping": 84
+    },
+    {
+        "ip": "89.106.84.72",
+        "port": 1081,
+        "secret": "",
+        "protocol": "SOCKS5",
+        "country_code": "US",
+        "ping": 125
+    },
+    {
+        "ip": "72.37.216.68",
+        "port": 4145,
+        "secret": "",
+        "protocol": "SOCKS5",
+        "country_code": "US",
+        "ping": 71
+    },
+    {
+        "ip": "8.211.194.85",
+        "port": 193,
+        "secret": "",
+        "protocol": "SOCKS5",
+        "country_code": "US",
+        "ping": 82
+    },
+    {
+        "ip": "98.178.72.21",
+        "port": 10919,
+        "secret": "",
+        "protocol": "SOCKS5",
+        "country_code": "US",
+        "ping": 85
+    },
+    {
+        "ip": "197.221.240.178",
+        "port": 80,
+        "secret": "",
+        "protocol": "SOCKS5",
+        "country_code": "US",
+        "ping": 240
+    },
+    {
+        "ip": "192.154.208.112",
+        "port": 9000,
+        "secret": "",
+        "protocol": "SOCKS5",
+        "country_code": "US",
+        "ping": 56
+    },
+    {
+        "ip": "199.58.184.97",
+        "port": 4145,
+        "secret": "",
+        "protocol": "SOCKS5",
+        "country_code": "US",
+        "ping": 58
+    },
+    {
+        "ip": "192.111.139.163",
+        "port": 19404,
+        "secret": "",
+        "protocol": "SOCKS5",
+        "country_code": "US",
+        "ping": 58
     }
 ]
