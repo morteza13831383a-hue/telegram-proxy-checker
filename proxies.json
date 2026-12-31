@@ -1,122 +1,122 @@
 [
     {
-        "ip": "103.153.247.74",
-        "port": 12,
+        "ip": "197.221.240.182",
+        "port": 80,
         "secret": "",
         "protocol": "SOCKS5",
         "country_code": "US",
-        "ping": 224
+        "ping": 296
     },
     {
-        "ip": "83.218.186.22",
-        "port": 5678,
+        "ip": "213.169.33.7",
+        "port": 8001,
         "secret": "",
         "protocol": "SOCKS5",
         "country_code": "US",
-        "ping": 191
+        "ping": 172
     },
     {
-        "ip": "8.213.222.157",
-        "port": 4000,
+        "ip": "47.76.144.139",
+        "port": 18080,
         "secret": "",
         "protocol": "SOCKS5",
         "country_code": "US",
-        "ping": 205
+        "ping": 140
     },
     {
-        "ip": "8.211.42.167",
-        "port": 8081,
+        "ip": "72.49.49.11",
+        "port": 31034,
         "secret": "",
         "protocol": "SOCKS5",
         "country_code": "US",
-        "ping": 134
+        "ping": 177
     },
     {
-        "ip": "162.35.163.246",
-        "port": 3128,
+        "ip": "37.128.252.5",
+        "port": 1080,
         "secret": "",
         "protocol": "SOCKS5",
         "country_code": "US",
-        "ping": 44
+        "ping": 200
     },
     {
-        "ip": "72.207.33.64",
+        "ip": "181.205.207.66",
+        "port": 1080,
+        "secret": "",
+        "protocol": "SOCKS5",
+        "country_code": "US",
+        "ping": 1177
+    },
+    {
+        "ip": "72.195.34.58",
         "port": 4145,
-        "secret": "",
-        "protocol": "SOCKS5",
-        "country_code": "US",
-        "ping": 87
-    },
-    {
-        "ip": "8.211.194.85",
-        "port": 8081,
         "secret": "",
         "protocol": "SOCKS5",
         "country_code": "US",
         "ping": 120
     },
     {
-        "ip": "195.114.209.50",
-        "port": 80,
-        "secret": "",
-        "protocol": "SOCKS5",
-        "country_code": "US",
-        "ping": 143
-    },
-    {
-        "ip": "72.194.42.131",
+        "ip": "184.170.249.65",
         "port": 4145,
         "secret": "",
         "protocol": "SOCKS5",
         "country_code": "US",
-        "ping": 88
+        "ping": 102
     },
     {
-        "ip": "77.108.53.117",
+        "ip": "192.252.220.89",
+        "port": 4145,
+        "secret": "",
+        "protocol": "SOCKS5",
+        "country_code": "US",
+        "ping": 47
+    },
+    {
+        "ip": "111.119.162.248",
+        "port": 10979,
+        "secret": "",
+        "protocol": "SOCKS5",
+        "country_code": "US",
+        "ping": 239
+    },
+    {
+        "ip": "202.166.219.80",
+        "port": 4153,
+        "secret": "",
+        "protocol": "SOCKS5",
+        "country_code": "US",
+        "ping": 232
+    },
+    {
+        "ip": "185.199.85.54",
         "port": 1080,
         "secret": "",
         "protocol": "SOCKS5",
         "country_code": "US",
-        "ping": 149
+        "ping": 1193
     },
     {
-        "ip": "184.182.240.12",
-        "port": 4145,
+        "ip": "8.217.103.13",
+        "port": 31406,
         "secret": "",
         "protocol": "SOCKS5",
         "country_code": "US",
-        "ping": 83
+        "ping": 140
     },
     {
-        "ip": "57.128.231.218",
-        "port": 1006,
+        "ip": "47.109.110.100",
+        "port": 8081,
         "secret": "",
         "protocol": "SOCKS5",
         "country_code": "US",
-        "ping": 144
+        "ping": 172
     },
     {
-        "ip": "8.213.222.247",
-        "port": 3128,
+        "ip": "8.211.49.86",
+        "port": 9098,
         "secret": "",
         "protocol": "SOCKS5",
         "country_code": "US",
-        "ping": 205
-    },
-    {
-        "ip": "74.119.144.60",
-        "port": 4145,
-        "secret": "",
-        "protocol": "SOCKS5",
-        "country_code": "US",
-        "ping": 77
-    },
-    {
-        "ip": "206.135.47.106",
-        "port": 999,
-        "secret": "",
-        "protocol": "SOCKS5",
-        "country_code": "US",
-        "ping": 1093
+        "ping": 151
     }
 ]
